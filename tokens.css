@@ -1,0 +1,82 @@
+/* Glassmorphism UI — generic design tokens
+ * Import or copy into :root for any project.
+ */
+
+:root {
+  /* Surfaces */
+  --glass-strong: rgba(255, 255, 255, 0.72);
+  --glass-mid: rgba(255, 255, 255, 0.48);
+  --glass-soft: rgba(255, 255, 255, 0.32);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-border-dim: rgba(255, 255, 255, 0.28);
+
+  /* Text */
+  --text-primary: #2a2d35;
+  --text-secondary: #6b7280;
+  --text-muted: #9aa3af;
+
+  /* Single accent */
+  --accent: #3b8ef0;
+  --accent-soft: rgba(59, 142, 240, 0.14);
+  --accent-strong: #2f7de0;
+  --danger: #e05a6d;
+
+  /* Aliases (compat) */
+  --accent-blue: var(--accent);
+  --accent-blue-soft: var(--accent-soft);
+  --accent-blue-strong: var(--accent-strong);
+  --accent-danger: var(--danger);
+
+  /* Category / feature tints (icons & card washes only) */
+  --tint-1: #f5b942;
+  --tint-1-bg: rgba(245, 185, 66, 0.18);
+  --tint-2: #e85aad;
+  --tint-2-bg: rgba(232, 90, 173, 0.16);
+  --tint-3: #3dcb8a;
+  --tint-3-bg: rgba(61, 203, 138, 0.16);
+  --tint-4: #f07178;
+  --tint-4-bg: rgba(240, 113, 120, 0.16);
+  --tint-5: #8b7cf6;
+  --tint-5-bg: rgba(139, 124, 246, 0.16);
+
+  /* Legacy aliases from earlier Area demo */
+  --work: var(--tint-1);
+  --work-bg: var(--tint-1-bg);
+  --music: var(--tint-2);
+  --music-bg: var(--tint-2-bg);
+  --docs: var(--tint-3);
+  --docs-bg: var(--tint-3-bg);
+  --movies: var(--tint-4);
+  --movies-bg: var(--tint-4-bg);
+  --demo: var(--tint-5);
+  --demo-bg: var(--tint-5-bg);
+  --accent-pink: #ff8ea3;
+  --accent-pink-soft: #ffb0bf;
+
+  /* Atmosphere blobs only */
+  --blob-coral: #ff6b88;
+  --blob-orange: #ff9a6b;
+  --blob-sky: #6aa8ff;
+  --blob-lilac: #b794f6;
+
+  /* Geometry */
+  --radius-window: 22px;
+  --radius-card: 18px;
+  --radius-control: 14px;
+  --radius-nav: 12px;
+  --radius-icon: 11px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-window: 0 24px 64px rgba(40, 30, 60, 0.22);
+  --shadow-card: 0 8px 28px rgba(40, 40, 80, 0.08);
+  --shadow-btn: 0 4px 14px rgba(40, 60, 100, 0.08);
+
+  /* Type */
+  --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-brand: "Outfit", "Noto Sans SC", sans-serif;
+
+  /* Blur */
+  --blur-window: 28px;
+  --blur-card: 10px;
+}
