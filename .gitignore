@@ -1,0 +1,6 @@
+.DS_Store
+.agents/
+.cursor/
+.claude/
+node_modules/
+*.log
