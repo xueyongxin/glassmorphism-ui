@@ -3,7 +3,9 @@
 通用 **Glassmorphism + Fluent Soft UI** 设计系统 Skill。  
 适用于 App、小程序、官网、落地页、网站、后台管理、仪表盘、桌面应用等。
 
-[![skills.sh](https://skills.sh/b/xueyongxin/glassmorphism-ui)](https://skills.sh/xueyongxin/glassmorphism-ui)
+[![View on skills.sh](https://img.shields.io/badge/skills.sh-glassmorphism--ui-0a0a0a?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii01IC01IDM0IDM0Ij48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTI0IDIyLjUyNUgwTDEyIDEuNDc1bDEyIDIxLjA1eiIvPjwvc3ZnPg==)](https://www.skills.sh/xueyongxin/glassmorphism-ui/glassmorphism-ui)
+
+Skill 主页：https://www.skills.sh/xueyongxin/glassmorphism-ui/glassmorphism-ui
 
 遵循 [Agent Skills](https://agentskills.io/) 规范，可用 [skills CLI](https://github.com/vercel-labs/skills) 一键安装到 Cursor、Claude Code、Codex 等代理。
 
@@ -74,10 +76,14 @@ LICENSE        # MIT
 
 ## 发现与徽章
 
-安装量会进入 [skills.sh](https://skills.sh/) 统计。可将下方徽章放进自己的文档：
+Skill 详情页（可访问）：
+
+https://www.skills.sh/xueyongxin/glassmorphism-ui/glassmorphism-ui
+
+安装量进入 [skills.sh](https://skills.sh/) 统计后，官方安装量徽章也会逐步可用。当前可先用：
 
 ```markdown
-[![skills.sh](https://skills.sh/b/xueyongxin/glassmorphism-ui)](https://skills.sh/xueyongxin/glassmorphism-ui)
+[![View on skills.sh](https://img.shields.io/badge/skills.sh-glassmorphism--ui-0a0a0a)](https://www.skills.sh/xueyongxin/glassmorphism-ui/glassmorphism-ui)
 ```
 
 浏览生态：https://skills.sh/
